@@ -1,0 +1,22 @@
+# secrets
+.env
+.envrc
+.env.*
+!.env.example
+*.pem
+*.key
+
+# build and test output
+/bin/
+*.test
+*.out
+*.prof
+coverage.*
+
+# editor and OS
+.DS_Store
+.vscode/
+.idea/
+
+# local database files
+infra/data/
